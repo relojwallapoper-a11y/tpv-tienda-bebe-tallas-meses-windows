@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TPV para Tienda de Bebé por Tallas y Meses en Windows (VeriFactu 2027)</title>
+  <meta name="description" content="Cómo gestionar el stock de una tienda de ropa de bebé por tallas en meses (00m a 36m), conjuntos de primera puesta, listas de nacimiento y VeriFactu en Windows.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://relojwallapoper-a11y.github.io/tpv-tienda-bebe-tallas-meses-windows/">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="TPV para Tienda de Bebé por Tallas y Meses en Windows (VeriFactu 2027)">
+  <meta property="og:description" content="Control de stock por meses (prematuro a 36m), código de barras por variante, listas de nacimiento con anticipos y facturación VeriFactu en Windows local.">
+  <meta property="og:url" content="https://relojwallapoper-a11y.github.io/tpv-tienda-bebe-tallas-meses-windows/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPV para Tienda de Bebé por Tallas y Meses en Windows">
+  <meta name="twitter:description" content="Guía práctica de tallas por meses, canastillas, código de barras y VeriFactu 2027 para comercios de bebé y puericultura.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "TPV para Tienda de Bebé por Tallas y Meses en Windows (VeriFactu 2027)",
+        "description": "Guía operativa para controlar tallas de recién nacido y meses (00m a 36m), código de barras, canastillas y facturación VeriFactu en tiendas de bebé.",
+        "inLanguage": "es-ES",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "author": {
+          "@type": "Person",
+          "name": "relojwallapoper-a11y"
+        },
+        "mainEntityOfPage": "https://relojwallapoper-a11y.github.io/tpv-tienda-bebe-tallas-meses-windows/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo controlar las tallas de recién nacido y meses sin duplicar artículos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Configurando una matriz de tallas específica para puericultura (00 prematuro, 0m primera puesta, 1m, 3m, 6m, 9m, 12m, 18m, 24m y 36m) y color dentro de cada modelo, con código de barras asignado a cada variante."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo gestionar conjuntos de primera puesta y accesorios sueltos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Creando el conjunto completo de primera puesta (gorro, manoplas, polaina y jubón) como una referencia con código propio y los complementos sueltos aparte, para que cada cobro descuente el stock exacto de tienda o almacén."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué cuesta un software TPV para tienda de bebé en Windows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Plan Inicio de Carrito5 es gratuito hasta 50 facturas al mes con artículos, clientes y proveedores ilimitados en Windows local. Para mayor volumen existe una licencia perpetua de 333 euros en pago único o la alternativa opcional en la nube Cuanube por 99,99 euros al mes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuáles son los plazos vigentes de VeriFactu para una tienda de bebé?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Real Decreto 1007/2023 vigente fija el 1 de enero de 2027 para sociedades y el 1 de julio de 2027 para autónomos. Cualquier anuncio sobre un posible aplazamiento a octubre de 2028 no consta publicado en el BOE y no es firme."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --border: #d5dee8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 2rem 1.25rem 3.5rem; }
+    header, main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    h1, h2, h3 { line-height: 1.25; color: #0f172a; }
+    h1 { font-size: 1.95rem; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.38rem; margin-top: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    p, li { color: #1e293b; }
+    a { color: var(--accent); font-weight: 600; }
+    nav.subnav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+    nav.subnav a {
+      background: #f1f5f9;
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      margin: 1.25rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.25rem 0;
+      font-size: 0.96rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f1f5f9; }
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">TPV Ropa de Bebé y Puericultura · Actualizado 26/12/2026</span>
+      <h1>TPV para Tienda de Bebé por Tallas y Meses en Windows</h1>
+      <p>En una tienda de ropa de bebé y puericultura, un mismo pelele o body cambia de demanda cada pocas semanas según la edad del niño. Trabajar con tallas genéricas provoca roturas en los meses más buscados y confusiones en el almacén. Un sistema preparado para tallaje por meses (de prematuro a 36 meses) permite consultar colores al instante en mostrador, cobrar con código de barras y atender listas de nacimiento sin errores.</p>
+      <nav class="subnav" aria-label="Navegación de la guía">
+        <a href="https://relojwallapoper-a11y.github.io/">Portal raíz de guías TPV</a>
+        <a href="#tallas-meses">Matriz por meses</a>
+        <a href="#canastillas-operativa">Canastillas y códigos</a>
+        <a href="#planes-verifactu">Planes y VeriFactu</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tallas-meses">
+        <h2>1. Matriz nativa por meses de vida y recién nacido (00m a 36m)</h2>
+        <p>Un bebé de 1 mes no utiliza la misma talla que uno de 6 o de 12 meses. Cuando el programa de caja separa cada mes como si fuera un artículo distinto, el inventario se dispersa y el personal pierde tiempo buscando en estanterías o trastienda.</p>
+        <p>Al utilizar un <a href="https://www.carrito5.com/bebe-tallas-meses-recien-nacido.html">TPV para tienda de bebé con tallas por meses y recién nacido</a> en el ordenador Windows del mostrador, la ficha del modelo agrupa toda la escala infantil:</p>
+        <ul>
+          <li><strong>Escala completa de puericultura:</strong> tallas 00 (prematuro), 0m (primera puesta), 1m, 3m, 6m, 9m, 12m, 18m, 24m y 36 meses, además de tallas dobles como 3-6m o 6-9m.</li>
+          <li><strong>Stock por tienda y almacén:</strong> al pulsar el modelo en pantalla se muestran al instante los colores y meses disponibles en cada ubicación.</li>
+          <li><strong>Conjuntos de primera puesta y sueltos:</strong> da de alta el conjunto completo (gorro, manoplas, polaina y jubón) con su referencia propia y los patucos o accesorios aparte para descontar exactamente lo que sale.</li>
+          <li><strong>Código de barras por variante:</strong> asigna un código propio o de fabricante a cada cruce de talla y color para cobrar con un solo escaneo.</li>
+        </ul>
+      </section>
+
+      <section id="canastillas-operativa">
+        <h2>2. Canastillas, listas de nacimiento y operativa local sin internet</h2>
+        <p>En comercios especializados de bebé suele haber jornadas con pocas ventas al día donde cada venta pesa mucho, sobre todo cuando familiares y amigos participan en regalos conjuntos o encargos de temporada. Contar con una <a href="https://www.carrito5.com/bebe-listas-nacimiento-canastillas.html">gestión de listas de nacimiento y canastillas con anticipos</a> permite anotar cada entrega a cuenta en la ficha del cliente, descontar el saldo pendiente y emitir el ticket regalo o factura final sin descuadres de caja.</p>
+        <p>Además, un <a href="https://www.carrito5.com/tpv-ropa-infantil-bebe-puericultura.html">software TPV para ropa infantil, bebés y puericultura en Windows</a> conserva la base de datos en el propio equipo de la tienda, de forma que una incidencia temporal de fibra no interrumpe los cobros ni las devoluciones.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Proceso de tienda</th>
+              <th>Ventaja práctica en mostrador</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bodies cruzados y peleles</strong></td>
+              <td>Control exacto por mes y color sin crear decenas de fichas dispersas para la misma prenda.</td>
+            </tr>
+            <tr>
+              <td><strong>Etiquetado y ticket regalo</strong></td>
+              <td>Impresión de etiquetas de código de barras en tallas pequeñas y emisión de comprobantes sin importe para cambios.</td>
+            </tr>
+            <tr>
+              <td><strong>Trabajo sin dependencia de red</strong></td>
+              <td>Cobros, consulta de tallas y cierre de caja locales en Windows 10 y Windows 11.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="planes-verifactu">
+        <h2>3. Modalidades de licencia y calendario VeriFactu (RD 1007/2023)</h2>
+        <div class="callout">
+          <strong>Plazos vigentes de VeriFactu:</strong> el Real Decreto 1007/2023 establece el <strong>1 de enero de 2027</strong> para sociedades y el <strong>1 de julio de 2027</strong> para autónomos. Cualquier anuncio sobre un posible aplazamiento a octubre de 2028 no consta publicado en el BOE y no es firme, por lo que conviene confirmarlo con tu asesoría.
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Modalidad en Carrito5</th>
+              <th>Capacidad y alcance</th>
+              <th>Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Plan Inicio (Windows local)</strong></td>
+              <td>Hasta 50 facturas al mes; artículos, tallas por meses, clientes y proveedores ilimitados; preparación VeriFactu AEAT.</td>
+              <td>0 EUR/mes (gratis)</td>
+            </tr>
+            <tr>
+              <td><strong>Licencia perpetua local</strong></td>
+              <td>Facturación ilimitada en el PC Windows de la tienda sin cuotas mensuales obligatorias.</td>
+              <td>333 EUR pago único</td>
+            </tr>
+            <tr>
+              <td><strong>Cuanube (alternativa nube opcional)</strong></td>
+              <td>Operativa y sincronización en la nube para comercios que prefieren entorno cloud.</td>
+              <td>99,99 EUR/mes</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <a href="https://relojwallapoper-a11y.github.io/">Volver al portal raíz de guías TPV en GitHub Pages</a> · <a href="./sitemap.xml">Sitemap</a> · <a href="./robots.txt">robots.txt</a>
+    </footer>
+  </div>
+</body>
+</html>
